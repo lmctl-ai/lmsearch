@@ -2,6 +2,13 @@
 
 lmsearch is a native C++ vector and neural search CLI and lmscript host combining ONNX, FAISS and AutoFaiss logic with the embedded lmcode VM (`vendor/lmcode/`). Sources are in `src/`, the DSL schema in `schema/lmsearch.dsl.json`, tests in `tests/` and `test.lms`.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmsearch
+depends_on: lmctl-ai/lmcode-cpp # Embedded VM and standard library pinned in sdk.lock
+```
+
 ## Start here
 
 Read [durable-memory/index.md](durable-memory/index.md) first. It lists the chapters (architecture, build and test, status, open items). Then read [README.md](README.md) for usage.
